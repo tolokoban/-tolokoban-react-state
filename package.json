@@ -20,23 +20,23 @@
         "pub": "npm publish --access public"
     },
     "devDependencies": {
-        "@babel/core": "^8.0.1",
-        "@types/node": "^26.1.1",
-        "@types/react": "^19.2.17",
-        "@types/react-dom": "^19.2.3",
-        "autoprefixer": "^10.5.2",
+        "@babel/core": "^8.1.5",
+        "@types/node": "^26.6.11",
+        "@types/react": "^19.3.3",
+        "@types/react-dom": "^19.3.0",
+        "autoprefixer": "^10.7.1",
         "babel-loader": "^10.1.1",
         "build-typescript-library": "^0.12.1",
-        "colord": "^2.9.3",
+        "colord": "^2.14.1",
         "json5": "^2.2.3",
-        "oxlint": "^1.88.0",
-        "postcss": "^8.5.16",
-        "typescript": "^5.9.3",
-        "typescript-plugin-css-modules": "^5.2.0"
+        "oxlint": "^1.97.0",
+        "postcss": "^8.5.34",
+        "typescript": "^7.0.2",
+        "typescript-plugin-css-modules": "^5.3.1"
     },
     "peerDependencies": {
-        "react": "^19.2.7",
-        "react-dom": "^19.2.7"
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1"
     },
     "eslintConfig": {
         "extends": "react-app"
@@ -54,6 +54,9 @@
         ]
     },
     "dependencies": {
-        "oxfmt": "^0.73.0"
+        "oxfmt": "^0.82.0"
+    },
+    "publishConfig": {
+        "registry": "https://npm.tolokoban.org/"
     }
 }
